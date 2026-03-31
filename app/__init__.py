@@ -1,0 +1,1 @@
+"""Image enhancement application package."""
